@@ -2,6 +2,8 @@
 
 A collection of small HTML, CSS and JavaScript projects — each one in its own folder, each one runnable by opening its `index.html` in a browser.
 
+# How to run: Open any project's folder and double-click its `index.html` — no installation or build step needed.
+
 | Project                | What it does                                                                              |
 | ---------------------- | ----------------------------------------------------------------------------------------- |
 | `character counter`    | Live character counter for typed text                                                     |
