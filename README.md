@@ -10,6 +10,6 @@ A collection of small HTML, CSS and JavaScript projects — each one in its own 
 | `css_components`       | Practice CSS components                                                                                                                                     |
 | `dynamic-profile-card` | Fill in a form and it generates a profile card — name, profession, bio and photo                                                                            |
 | `quiz-game`            | “How well do you know me?” friendship quiz — 5 questions, 4 options each, first click locks the answer, score out of 5 with a result comment and play-again |
-| `reg form`             | Registration form                                                                                                                                           |
+| `reg form`             | Create-account form with validation — username 4+ characters, password 8+, confirm-password match, terms checkbox, Sign Up disabled until complete          |
 | `safex-landing-page`   | Landing page built for SafeX Solutions                                                                                                                      |
 | `to-do-list app`       | To-do list with add, complete, delete and filters — tasks are kept while the page is open                                                                   |
