@@ -6,7 +6,7 @@ A collection of small HTML, CSS and JavaScript projects — each one in its own 
 
 | Project                | What it does                                                                                                                                                |
 | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `character counter`    | Live character counter for typed text                                                                                                                       |
+| `character counter`    | 10-character limit counter — shows characters remaining as you type, turns red and counts negative past the limit                                           |
 | `css_components`       | Practice CSS components                                                                                                                                     |
 | `dynamic-profile-card` | Fill in a form and it generates a profile card — name, profession, bio and photo                                                                            |
 | `quiz-game`            | “How well do you know me?” friendship quiz — 5 questions, 4 options each, first click locks the answer, score out of 5 with a result comment and play-again |
