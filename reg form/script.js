@@ -10,10 +10,10 @@ let errorSpan = document.querySelector("#username-error");
 let passlenerr = document.querySelector("#len-error");
 let passmatcherr = document.querySelector("#match-error");
 function togglebutton() {
-  const isuserfill = username.value.trim() !== " ";
-  const isemailfill = email.value.trim() !== " ";
-  const ispassfill = pass.value.trim() !== " ";
-  const isconfpassfill = confpass.value.trim() !== " ";
+  const isuserfill = username.value.trim() !== "";
+  const isemailfill = email.value.trim() !== "";
+  const ispassfill = pass.value.trim() !== "";
+  const isconfpassfill = confpass.value.trim() !== "";
   const ischeck = checkbox.checked;
 
   if (isuserfill && isemailfill && ispassfill && isconfpassfill && ischeck) {
@@ -39,7 +39,7 @@ form.addEventListener("submit", function (dets) {
     errorSpan.textContent = " ";
   }
 
-  if (p !== cp || p === " ") {
+  if (p !== cp || p === "") {
     passmatcherr.textContent = "password does not match try again";
   } else {
     passmatcherr.textContent = " ";
